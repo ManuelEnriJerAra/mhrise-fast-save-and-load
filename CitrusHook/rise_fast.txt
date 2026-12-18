@@ -1,0 +1,8 @@
+replace load
+# First line: "replace load" = on, "shadow" = off. You can also switch it from the in-game menu (title screen).
+# If the plugin cannot find your Steam account, remove the # on the next line and put your SteamID64
+# steamid=7656119XXXXXXXXXX
+# If the plugin cannot find your save folder, remove the # and put the path of your win64_save folder
+# folder=C:\Program Files (x86)\Steam\userdata\YOURACCOUNT\1446780\remote\win64_save
+# To keep the original 1 s wait after saving, remove the # on the next line
+# keep_save_wait

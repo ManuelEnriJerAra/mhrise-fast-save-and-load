@@ -1,0 +1,10 @@
+# Only the mod's source is published: everything else in this folder stays local
+/*
+!/.gitignore
+!/README.md
+!/CitrusHook/
+/CitrusHook/*
+!/CitrusHook/citrus_fast.cpp
+!/CitrusHook/curves.h
+!/CitrusHook/rise_fast_menu.lua
+!/CitrusHook/rise_fast.txt
