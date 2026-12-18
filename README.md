@@ -16,6 +16,7 @@ the start of the action until the game is ready, with the mod switched off or on
 
 https://github.com/user-attachments/assets/6044457e-9d30-4e8c-ad71-29a8eccea4be
 
+[Watch the comparison on YouTube](https://www.youtube.com/watch?v=9dRh7qIOics)
 
 ## Why the game saves slowly
 
